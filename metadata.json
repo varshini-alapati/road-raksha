@@ -1,0 +1,9 @@
+{
+  "name": "Road Rakshak 2.0",
+  "description": "AI-powered road safety dashboard featuring visual hazard detection, accident analytics, and automated civic reporting generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
